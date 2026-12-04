@@ -1,0 +1,7 @@
+yfinance>=0.2.54
+pandas>=2.1
+pandas-ta>=0.3.14b0; python_version < "3.14"
+requests>=2.31
+rich>=13.7
+streamlit>=1.38
+pytest>=8.0
